@@ -2,5 +2,3 @@
     - Users can create exercises, update exercises they have created, and delete exercises they have created, as well as read all exercises in database.
   - Workouts
     - Users can create workouts that will contain different exercises, read all workouts they have created, and delete workouts they have created.
-  - Search
-    - Users can search for different exercises to add to their workouts or to have different options for their workouts.
